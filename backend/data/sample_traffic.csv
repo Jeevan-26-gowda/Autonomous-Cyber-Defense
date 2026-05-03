@@ -1,0 +1,6 @@
+label,request_rate,failed_logins,packet_size,unique_ports,bytes_per_second,same_ip_hits
+normal,18,0,520,3,2100,6
+ddos,1050,0,760,8,110000,980
+brute_force,95,58,430,4,9500,155
+malware,150,6,1650,33,52000,70
+anomaly,240,10,950,17,23000,205
